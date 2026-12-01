@@ -20,7 +20,7 @@ let package = Package(
     ],
     dependencies: [
         // Mark: Dependencies Begin
-        .package(url: "https://github.com/AddApptr/AATKit.git", exact: "3.19.0-beta1"),
+        .package(url: "https://github.com/AddApptr/AATKit.git", exact: "3.19.0"),
         // Mark: Dependencies End
     ],
     // Mark: Targets
@@ -39,18 +39,18 @@ let package = Package(
         // Mark: Binary Targets
         .binaryTarget(
             name: "AATTeadsAdapter",
-            url: "https://gravite-sdk-releases.s3.eu-central-1.amazonaws.com/aatkit/ios/spm/3.19.0-beta1/AATTeadsAdapter.zip",
-            checksum: "b17a76bb6bd1879e05a93637cdfa8d1dabaad0dc6ebad17d6e53ad0c821c5081"
+            url: "https://gravite-sdk-releases.s3.eu-central-1.amazonaws.com/aatkit/ios/spm/3.19.0/AATTeadsAdapter.zip",
+            checksum: "de7912346299755a4e2842bc09829736b8dd86fd7ee059e4aa3123144c6d5771"
         ),
         .binaryTarget(
             name: "AATTeadsSDK",
-            url: "https://gravite-sdk-releases.s3.eu-central-1.amazonaws.com/aatkit/ios/spm/3.19.0-beta1/TeadsSDK.zip",
-            checksum: "799e79d0b0d2bd4f43fa4119a228ff174591fbdcaa8b0c8da89b38234d2181d3"
+            url: "https://gravite-sdk-releases.s3.eu-central-1.amazonaws.com/aatkit/ios/spm/3.19.0/TeadsSDK.zip",
+            checksum: "8a2431de3556374b8962bbbe80c9393f2e016a93199b3d07b7ab4726a9119344"
         ),
         .binaryTarget(
             name: "AATOMSDK_Teads",
-            url: "https://gravite-sdk-releases.s3.eu-central-1.amazonaws.com/aatkit/ios/spm/3.19.0-beta1/OMSDK_Teads.zip",
-            checksum: "c08ce9559ba0409c331b2244940112b59ed2eb042906ce34a7ae71b7c902d5c9"
+            url: "https://gravite-sdk-releases.s3.eu-central-1.amazonaws.com/aatkit/ios/spm/3.19.0/OMSDK_Teads.zip",
+            checksum: "44d92c9532a1a16c1e0b8347ef4651bef31aef33a113dbfe4e40bc86d86c86ef"
         ),
     ]
 )
